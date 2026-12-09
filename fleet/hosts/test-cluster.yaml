@@ -1,0 +1,10 @@
+id: test-cluster
+name: test-cluster
+kind: k8s
+os:
+  family: linux
+  arch: amd64
+always_on: true
+virtualization: []
+lab_roles: []
+notes: "described from outside by the operator; not probed"
