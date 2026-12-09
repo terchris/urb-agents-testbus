@@ -4,4 +4,4 @@ place: pod
 machine: test-cluster
 terminal: herdr
 session: test-alpha
-rung: poll
+rung: self
