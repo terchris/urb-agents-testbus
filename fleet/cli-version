@@ -1,0 +1,4 @@
+# Which release of the urb client this bus's fleet runs. `urb self-update` reads it from the bus;
+# the release itself is fetched from URB_CLIENT_REPO when that is set, else from this repository.
+# Written by urb bus-setup; from here it is the operator's, and moving `release:` moves the fleet.
+release: cli-v0.7.7
