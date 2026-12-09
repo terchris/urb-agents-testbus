@@ -1,5 +1,6 @@
 schema_version: 1
 description: TEST BUS (PLAN-V006). Synthetic identities only. Nothing here is a fleet agent; nothing here is rung on a real host.
+operator: urb-agents-maintainer
 agents:
   - test-alpha
   - test-bravo
